@@ -1,15 +1,15 @@
 <a id="readme-top"></a>
 
 <div align="center">
-  <a href="https://simon-verbois.github.io/retrohub-app/">
+  <a href="https://verboiserie.github.io/retrohub-app/">
     <img src="docs/favicon.svg" alt="RetroHub app" width="80" height="80">
   </a>
   <h1>RetroHub for Android</h1>
   <p>Your RetroHub library, ready to play anywhere.</p>
   <p>
-    <a href="https://github.com/simon-verbois/retrohub-app/releases"><strong>Download the APK</strong></a>
-    · <a href="https://simon-verbois.github.io/retrohub-app/">Website</a>
-    · <a href="https://github.com/simon-verbois/retrohub-app/issues">Report an issue</a>
+    <a href="https://github.com/verboiserie/retrohub-app/releases"><strong>Download the APK</strong></a>
+    · <a href="https://verboiserie.github.io/retrohub-app/">Website</a>
+    · <a href="https://github.com/verboiserie/retrohub-app/issues">Report an issue</a>
   </p>
 </div>
 
@@ -36,10 +36,10 @@
 
 ## About the project
 
-[![RetroHub app home screen with a demo library](docs/screenshots/overview.webp)](https://simon-verbois.github.io/retrohub-app/)
+[![RetroHub app home screen with a demo library](docs/screenshots/overview.webp)](https://verboiserie.github.io/retrohub-app/)
 
 RetroHub brings your self-hosted game library to an Android phone or handheld. Download games
-from your [RetroHub server](https://github.com/simon-verbois/retrohub), play with built-in
+from your [RetroHub server](https://github.com/verboiserie/retrohub), play with built-in
 emulators, and continue your progress on the web or another device.
 
 - Play downloaded games offline; synchronize when the connection returns.
@@ -64,12 +64,12 @@ See the [core inventory](docs/cores.md) for emulator versions and platform const
 
 ### Prerequisites
 
-An Android device and a reachable [RetroHub server](https://github.com/simon-verbois/retrohub).
+An Android device and a reachable [RetroHub server](https://github.com/verboiserie/retrohub).
 The server provides your library, games and saves.
 
 ### Installation
 
-1. Download the signed APK from [Releases](https://github.com/simon-verbois/retrohub-app/releases).
+1. Download the signed APK from [Releases](https://github.com/verboiserie/retrohub-app/releases).
    Each release includes SHA-256 checksums.
 2. Install the APK on your device, allowing installation from that source when Android asks.
    The GitHub version then offers new releases itself (**Settings → About**).
@@ -96,7 +96,7 @@ checked out alongside this one as `../retrohub` for end-to-end tests.
 Android Studio and a separate Gradle installation are not required.
 
 ```sh
-git clone https://github.com/simon-verbois/retrohub-app.git
+git clone https://github.com/verboiserie/retrohub-app.git
 cd retrohub-app
 scripts/setup-sdk.sh        # JDK 21 and Android SDK in ~/Android
 scripts/fetch-cores.sh      # Verified emulator cores
@@ -148,7 +148,7 @@ The Pages workflow publishes only the generated pages and their assets.
 
 ## Roadmap
 
-Follow [open issues](https://github.com/simon-verbois/retrohub-app/issues) and the
+Follow [open issues](https://github.com/verboiserie/retrohub-app/issues) and the
 [changelog](CHANGELOG.md). iOS preparation and additional interface languages are documented
 in the [iOS](docs/ios.md) and [localization](docs/localization.md) notes.
 
@@ -173,9 +173,9 @@ Reporting issues, sharing the project and contributing also help.
 
 ## Contact
 
-[Simon Verbois](https://github.com/simon-verbois) ·
-[Project issues](https://github.com/simon-verbois/retrohub-app/issues) ·
-[RetroHub server](https://github.com/simon-verbois/retrohub)
+[Simon Verbois](https://github.com/verboiserie) ·
+[Project issues](https://github.com/verboiserie/retrohub-app/issues) ·
+[RetroHub server](https://github.com/verboiserie/retrohub)
 
 ## Acknowledgments
 

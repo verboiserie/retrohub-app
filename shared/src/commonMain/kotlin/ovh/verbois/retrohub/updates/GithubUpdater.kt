@@ -58,7 +58,7 @@ data class AppRelease(
 class GithubUpdater(
     private val http: HttpClient,
     private val fs: FileSystem,
-    private val repository: String = "simon-verbois/retrohub-app",
+    private val repository: String = "verboiserie/retrohub-app",
     private val apiBase: String = "https://api.github.com",
     private val downloadBase: String = "https://github.com",
 ) {

@@ -10,6 +10,12 @@ change, in plain text. Never rewrite the notes of a published version.
 
 ## [Unreleased]
 
+## [2026.53.1] - 2026-12-31
+
+### Changed
+
+- The project moved to a new GitHub address. RetroHub 2026.52.3 and earlier cannot install this update by themselves: download it once from GitHub and install it.
+
 ## [2026.52.3] - 2026-12-23
 
 ### Changed
